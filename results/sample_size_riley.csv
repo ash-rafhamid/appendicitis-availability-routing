@@ -1,0 +1,5 @@
+branch,source_predictors,encoded_parameters,anticipated_r2cs,r2cs,available_n,events,max_r2cs,criterion1_shrinkage,criterion2_optimism,criterion3_intercept,required
+full,37,108,conservative default: 15% of maximum,0.11170944770207919,430,246,0.7447296513471946,8150,2679,377,8150
+full,37,108,optimistic: 40% of maximum,0.29789186053887784,430,246,0.7447296513471946,2687,2382,377,2687
+clinical,22,66,conservative default: 15% of maximum,0.11170944770207919,430,246,0.7447296513471946,4981,1637,377,4981
+clinical,22,66,optimistic: 40% of maximum,0.29789186053887784,430,246,0.7447296513471946,1642,1456,377,1642

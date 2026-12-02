@@ -1,0 +1,9 @@
+{
+  "temperature_row_index_development": 318,
+  "n_wbc_rows_external": 25,
+  "uncorrected_wbc_range": [
+    5570.0,
+    38990.0
+  ],
+  "wbc_rows_diameter_recorded": 8
+}

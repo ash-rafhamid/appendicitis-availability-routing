@@ -1,0 +1,13 @@
+date_completed,analysis,training_cohort,dusseldorf_role,status_in_paper,main_external_result_of_selected_or_closest_procedure
+before 2026-10-21,Historical gate variants (baseline and weighted gate) from earlier project code,Regensburg 430,External test,Reference only; superseded by the 12-family run,Baseline gate 82.1%; weighted gate 82.7%
+2026-10-21,Main 12-family nested study (this paper); selected gate designated before its external run,Regensburg 430,External test,Primary analysis,Selected gate 82.1% accuracy; AUROC 0.837
+2026-10-23,TabPFN pretrained tabular model (full37; clinical22; gate; voting),Regensburg 430,External test,Disclosed exploratory,Gate 81.1%; full37 67.8%
+2026-10-23,Balancing (class weights; over- and undersampling; SMOTENC) on RF/XGBoost gate,Regensburg 430,External test,Disclosed exploratory,Training-selected 81.1%; no balancing 81.7%
+2026-10-23,Voting weights and cutoff rules for the same members,Regensburg 430,External test,Disclosed exploratory,Weighted soft recall-targeted rule 81.7%
+2026-10-24,Estimated absolute neutrophil count added (38/23 inputs),Regensburg 430,External test,Disclosed exploratory,Selected gate 81.7%; AUROC 0.765
+2026-10-24,Gate transfer policies (183 reported rows; AUROC- and balanced-accuracy-selected variants),Regensburg 430,External test,Disclosed exploratory,Best new policy 78.4%; none exceeded the original gate
+2026-10-24,LightGBM and CatBoost added (14 families),Regensburg 430,External test,Disclosed exploratory,Selected gate 82.1%; AUROC 0.836
+2026-10-24,Reverse direction: trained on Duesseldorf and tested on Regensburg,Duesseldorf 301,Training and selection,Disclosed exploratory,Regensburg test: selected gate 75.1%; AUROC 0.751
+2026-10-24,Pooled 731 patients with both hospitals in training and testing folds,Both hospitals,Training and testing folds,Disclosed exploratory; not an external test,Pooled internal testing only
+2026-11-09,No-gate model on mutual-information-selected predictors,Regensburg 430,External test,Disclosed exploratory,67.8% accuracy; AUROC 0.826
+2026-11-27 to 2026-12-02,Revision analyses (reference rules; clinical scores; data corrections; soft scoring; no indicators; label definition),Regensburg 430,External test,Post hoc; reported in this paper,See Tables 3 to 5

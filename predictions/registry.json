@@ -1,0 +1,1599 @@
+[
+  {
+    "family": "LR",
+    "params": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "ec961100c9dd2f2f191a",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 0.01,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "6070cd9ed574c555d209",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 0.01,
+      "solver": "liblinear",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "f2c7c6462adf28862a64",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 0.1,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "977e1f676c9debd9fe56",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 0.1,
+      "solver": "liblinear",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "f23c7fa741b68dfb494d",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 1.0,
+      "solver": "liblinear",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "01ca7d67ff8f584b1eca",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 10.0,
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "e2a429f34e4db7d400db",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "LR",
+    "params": {
+      "C": 10.0,
+      "solver": "liblinear",
+      "max_iter": 1000,
+      "random_state": 20261021
+    },
+    "id": "19b9d95928d2a1ef55b9",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": null,
+      "min_samples_split": 2,
+      "random_state": 20261021
+    },
+    "id": "f39e8e8ae31e196199ef",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 5,
+      "min_samples_split": 2,
+      "random_state": 20261021
+    },
+    "id": "c445ce687065cef5366d",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 5,
+      "min_samples_split": 5,
+      "random_state": 20261021
+    },
+    "id": "11d85510bde27d59fce5",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 5,
+      "min_samples_split": 10,
+      "random_state": 20261021
+    },
+    "id": "a14ef23bdca8c1efb438",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "random_state": 20261021
+    },
+    "id": "8534f41a282aab8a2b89",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 10,
+      "min_samples_split": 5,
+      "random_state": 20261021
+    },
+    "id": "f226d17b32e0bba12e8c",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 10,
+      "min_samples_split": 10,
+      "random_state": 20261021
+    },
+    "id": "54368a8c28aa8b9837b3",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 15,
+      "min_samples_split": 2,
+      "random_state": 20261021
+    },
+    "id": "822ba691851150ffa13b",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 15,
+      "min_samples_split": 5,
+      "random_state": 20261021
+    },
+    "id": "e0a5c23b21cecba05a13",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 15,
+      "min_samples_split": 10,
+      "random_state": 20261021
+    },
+    "id": "d62bf626dae95b30c7e4",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 20,
+      "min_samples_split": 2,
+      "random_state": 20261021
+    },
+    "id": "d080cc37e964542675d7",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "random_state": 20261021
+    },
+    "id": "8961444ebe64a015b104",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": 20,
+      "min_samples_split": 10,
+      "random_state": 20261021
+    },
+    "id": "c534f79f1783d57991f6",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": null,
+      "min_samples_split": 5,
+      "random_state": 20261021
+    },
+    "id": "f33103fcddfc3253d313",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "DT",
+    "params": {
+      "max_depth": null,
+      "min_samples_split": 10,
+      "random_state": 20261021
+    },
+    "id": "f3da9b58a3385adb9ce3",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 1.0,
+      "kernel": "rbf",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "fd029ddd912a026b0e8a",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 0.1,
+      "kernel": "rbf",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "a8bb8a8bdb9b141bd78d",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 0.1,
+      "kernel": "linear",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "76e0368d0132b7a8c6b7",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 0.1,
+      "kernel": "rbf",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "fe2d3530195da238a457",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 0.1,
+      "kernel": "linear",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "87becfef89ae1d6e46e1",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 1.0,
+      "kernel": "linear",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "0753359aac68c215858f",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 1.0,
+      "kernel": "rbf",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "1172d1eb94731b0e129e",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 1.0,
+      "kernel": "linear",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "7447b93621cf0940837d",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 10.0,
+      "kernel": "rbf",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "3b038374d8b7c908e47f",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 10.0,
+      "kernel": "linear",
+      "gamma": "scale",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "0180dcfb1d73e345a546",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 10.0,
+      "kernel": "rbf",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "dcc401107a712b066b53",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "SVM",
+    "params": {
+      "C": 10.0,
+      "kernel": "linear",
+      "gamma": "auto",
+      "probability": true,
+      "random_state": 20261021
+    },
+    "id": "ecaf2b03d5af04707e8f",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "n_jobs": 1
+    },
+    "id": "3b8d83e817eb57d9050d",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "uniform",
+      "n_jobs": 1
+    },
+    "id": "e3c76b4c9c5a80044f6c",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 3,
+      "weights": "distance",
+      "n_jobs": 1
+    },
+    "id": "61834cf2349cf2ff3272",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 5,
+      "weights": "distance",
+      "n_jobs": 1
+    },
+    "id": "569329636ad86e2ea564",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 7,
+      "weights": "uniform",
+      "n_jobs": 1
+    },
+    "id": "ba4b66bf72fee324b337",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 7,
+      "weights": "distance",
+      "n_jobs": 1
+    },
+    "id": "6b3f7e5af5c86c774a67",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 9,
+      "weights": "uniform",
+      "n_jobs": 1
+    },
+    "id": "75b60934c5a893d26067",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 9,
+      "weights": "distance",
+      "n_jobs": 1
+    },
+    "id": "6ee67aab870097357a17",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 11,
+      "weights": "uniform",
+      "n_jobs": 1
+    },
+    "id": "73347b3832b6ace9e419",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "KNN",
+    "params": {
+      "n_neighbors": 11,
+      "weights": "distance",
+      "n_jobs": 1
+    },
+    "id": "93495a02765ee4b4ea7c",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GaussianNB",
+    "params": {
+      "var_smoothing": 1e-09
+    },
+    "id": "f78b515450310f45b9fd",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "BernoulliNB",
+    "params": {
+      "alpha": 1.0,
+      "binarize": 0.0
+    },
+    "id": "aece7aafac4c6d488065",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "BernoulliNB",
+    "params": {
+      "alpha": 0.1,
+      "binarize": 0.0
+    },
+    "id": "d2533f099699129133b0",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "BernoulliNB",
+    "params": {
+      "alpha": 0.5,
+      "binarize": 0.0
+    },
+    "id": "7ef5e30dd744a1d1c580",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "BernoulliNB",
+    "params": {
+      "alpha": 2.0,
+      "binarize": 0.0
+    },
+    "id": "2591498556d7f28c133f",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "35ceaa7f7682d25b3ad7",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "8a752a9f07dba375704d",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "b38e4aac8079150d6b36",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "a08273d11300ab5727d3",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "8054ce04071ba274ff80",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "4d1d08986d45c4a79060",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "18889a57fea716ede600",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "3ba53aa6d01255468df9",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "200110bf54394fc5b03a",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "random_state": 20261021
+    },
+    "id": "fd5d8fbfefa56c67ff3d",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "random_state": 20261021
+    },
+    "id": "bf6345c0ca5a0d209b57",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "random_state": 20261021
+    },
+    "id": "3576f1263f03abd79369",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "random_state": 20261021
+    },
+    "id": "fd2b71a1be2a01e0ab45",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "random_state": 20261021
+    },
+    "id": "d95dd0a5ad7542f34016",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.1,
+      "random_state": 20261021
+    },
+    "id": "1ad4327e14cb3829f14e",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.2,
+      "random_state": 20261021
+    },
+    "id": "dc61eccfac43b0651e21",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.2,
+      "random_state": 20261021
+    },
+    "id": "0f866f21eb02c78ddb0e",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "GBM",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.2,
+      "random_state": 20261021
+    },
+    "id": "6c71c1a360c819e6fa6a",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "AdaBoost",
+    "params": {
+      "n_estimators": 50,
+      "learning_rate": 1.0,
+      "random_state": 20261021
+    },
+    "id": "75d75dad51fa2699549b",
+    "roles": [
+      "reference"
+    ]
+  },
+  {
+    "family": "AdaBoost",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.5,
+      "random_state": 20261021
+    },
+    "id": "77eee0b8a8dea7a0dabb",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "AdaBoost",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.5,
+      "random_state": 20261021
+    },
+    "id": "3265505c4457f683ffbf",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "AdaBoost",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 1.0,
+      "random_state": 20261021
+    },
+    "id": "2820b92c5feb8f8ffb77",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "AdaBoost",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 1.0,
+      "random_state": 20261021
+    },
+    "id": "18976aeaa34770d7f927",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "2352c4de66bf0637d03e",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "845e3e907b68ddc0c36a",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "656ee60b83433dd9b420",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 10,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "059014261ef9e2dbe83e",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "c85d96b9b82adb9d1291",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "63d54ff33566316d4e8b",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 20,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "139c77c9ca3c234a442b",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "818198b0f7d82abf3de9",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "ExtraTrees",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021
+    },
+    "id": "ac5b062140a686330b4e",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.3,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "73b34394bf9edfc5f8bc",
+    "roles": [
+      "reference"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "be2ddd1469f1d531c03c",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "0f4f376077f66ceea215",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "244a3517aa034dc2c8b7",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "de89d91453599c29ccb7",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.2,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "51a2ad597f00fd0d32bd",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 200,
+      "learning_rate": 0.2,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "2bf271a374ca217398f6",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        100
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "max_iter": 200,
+      "random_state": 20261021
+    },
+    "id": "69ed03ef57e45c4864f2",
+    "roles": [
+      "reference",
+      "grid"
+    ]
+  },
+  {
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        50
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "max_iter": 200,
+      "random_state": 20261021
+    },
+    "id": "29cbddf1a4c2e622f8ac",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        50
+      ],
+      "activation": "tanh",
+      "solver": "adam",
+      "max_iter": 200,
+      "random_state": 20261021
+    },
+    "id": "e9da2407ccec327ce5fd",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "MLP",
+    "params": {
+      "hidden_layer_sizes": [
+        100
+      ],
+      "activation": "tanh",
+      "solver": "adam",
+      "max_iter": 200,
+      "random_state": 20261021
+    },
+    "id": "a71508e374c6f465fa5b",
+    "roles": [
+      "grid"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt"
+    },
+    "id": "84bb7eee8b3498ee889f",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "ccp_alpha": 0.0
+    },
+    "id": "8dbb9c19b29820d9cb7d",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 4,
+      "max_features": "sqrt",
+      "ccp_alpha": 0.002
+    },
+    "id": "f482a20e920289ea0be2",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 4,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 8,
+      "max_features": 1.0,
+      "ccp_alpha": 0.0
+    },
+    "id": "29c8c477ba59cc41f855",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "ccp_alpha": 0.0
+    },
+    "id": "e348f6341a6bdce9dc58",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 4,
+      "max_features": 0.5,
+      "ccp_alpha": 0.0
+    },
+    "id": "3cbb5345b30e89abe1bf",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "ccp_alpha": 0.002
+    },
+    "id": "e49c5c1ed0e2cb14cff4",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 4,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 4,
+      "max_features": "sqrt",
+      "ccp_alpha": 0.0
+    },
+    "id": "f5caae67d8642615aaa3",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "RF",
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "min_samples_leaf": 4,
+      "max_features": 0.5,
+      "ccp_alpha": 0.0
+    },
+    "id": "efafb8d1f47a44ba4f6e",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_child_weight": 3,
+      "reg_lambda": 5.0,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist"
+    },
+    "id": "22181c86bd87d82279c6",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 1,
+      "min_child_weight": 15,
+      "reg_lambda": 5.0,
+      "subsample": 1.0,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 0.0,
+      "gamma": 0.5
+    },
+    "id": "bd28b51f7d025e4161d3",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.025,
+      "max_depth": 3,
+      "min_child_weight": 8,
+      "reg_lambda": 10.0,
+      "subsample": 0.7,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 0.1,
+      "gamma": 0.5
+    },
+    "id": "8a4d953c5ac4ad1e6a30",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 15,
+      "reg_lambda": 10.0,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 0.0,
+      "gamma": 0.0
+    },
+    "id": "e41a3f224966c1c77505",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 150,
+      "learning_rate": 0.025,
+      "max_depth": 1,
+      "min_child_weight": 15,
+      "reg_lambda": 5.0,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 0.0,
+      "gamma": 0.5
+    },
+    "id": "737352f44880be552525",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 150,
+      "learning_rate": 0.05,
+      "max_depth": 1,
+      "min_child_weight": 8,
+      "reg_lambda": 10.0,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 0.0,
+      "gamma": 0.5
+    },
+    "id": "df9f7d17bffba0b33623",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_child_weight": 15,
+      "reg_lambda": 20.0,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 1.0,
+      "gamma": 0.0
+    },
+    "id": "2e1153f97426620418b4",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 1,
+      "min_child_weight": 3,
+      "reg_lambda": 20.0,
+      "subsample": 1.0,
+      "colsample_bytree": 0.7,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 1.0,
+      "gamma": 0.5
+    },
+    "id": "697fb455dc4b3775ffd4",
+    "roles": [
+      "prior_regularization"
+    ]
+  },
+  {
+    "family": "XGB",
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 15,
+      "reg_lambda": 20.0,
+      "subsample": 0.7,
+      "colsample_bytree": 1.0,
+      "n_jobs": 1,
+      "random_state": 20261021,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "tree_method": "hist",
+      "reg_alpha": 1.0,
+      "gamma": 0.5
+    },
+    "id": "e86e50c78b178a544717",
+    "roles": [
+      "prior_regularization"
+    ]
+  }
+]

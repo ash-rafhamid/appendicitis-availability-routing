@@ -1,0 +1,6 @@
+{
+  "bootstrap": 2000,
+  "seed": 20261127,
+  "interval": "percentile, diagnosis-stratified, fixed predictions (no refitting)",
+  "multiplicity": "none; all p values are unadjusted and exploratory"
+}

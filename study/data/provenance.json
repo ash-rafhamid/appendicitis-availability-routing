@@ -1,0 +1,51 @@
+{
+  "sources": [
+    {
+      "dataset": "R430",
+      "hospital": "Regensburg",
+      "records": 430,
+      "positive": 246,
+      "negative": 184,
+      "original_file": "appendicitis-development.csv",
+      "sha256": "b792d08bcc2f30a8e0cbdb4e9a10d279d521afd4e369de681de656a0bec64d70",
+      "source_url": "https://raw.githubusercontent.com/i6092467/pediatric-appendicitis-ml-ext/main/data/app_data.csv",
+      "corrections": {
+        "temperature_26_9_to_36_9": 1,
+        "wbc_divide_1000": 0
+      },
+      "exact_duplicate_full_raw_rows": 0,
+      "diameter_recorded": 266
+    },
+    {
+      "dataset": "D301",
+      "hospital": "Duesseldorf",
+      "records": 301,
+      "positive": 230,
+      "negative": 71,
+      "original_file": "appendicitis-external.csv",
+      "sha256": "b149465ad13248d30d5b2314649dd4e6bd36369445ff7594f505adbd1c5da8b4",
+      "source_url": "https://raw.githubusercontent.com/i6092467/pediatric-appendicitis-ml-ext/main/data/app_data_ext.csv",
+      "corrections": {
+        "temperature_26_9_to_36_9": 0,
+        "wbc_divide_1000": 25
+      },
+      "exact_duplicate_full_raw_rows": 0,
+      "diameter_recorded": 69
+    }
+  ],
+  "historical_prediction_source_sha256": "23e7e6c5be9b38bdd10943346085e000a20b5db254a4917eb00478385150f086",
+  "historical_internal_source_sha256": "74fbcd2e8393daa7ebd72f0e2b94446f7010f9576b263e8f2f9ba14d2345a577",
+  "historical_freeze": {
+    "predictions_sha256": "23e7e6c5be9b38bdd10943346085e000a20b5db254a4917eb00478385150f086",
+    "lock_sha256": "869d951dcd2cfb187dc3dd613ccf6f3a1f6b6b36380b83ba35f2bf3f39fd0448",
+    "external_target_parsed_for_this_run": false,
+    "cohorts_previously_examined": true,
+    "created_utc": "2026-10-21T19:45:31.979286+00:00"
+  },
+  "historical_training_records": 430,
+  "historical_full_inputs": 37,
+  "historical_clinical_inputs": 22,
+  "historical_best_accuracy_variant": "Weighted historical gate was an exploratory secondary comparison.",
+  "limitation": "Both hospitals have been inspected repeatedly. These are exploratory reused-cohort comparisons, not fresh external confirmation. Historical selection/preprocessing differs from this run.",
+  "created_utc": "2026-10-23T05:45:54.752899+00:00"
+}

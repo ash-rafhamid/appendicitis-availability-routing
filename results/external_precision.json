@@ -1,0 +1,8 @@
+{
+  "external_events": 230,
+  "external_non_events": 71,
+  "rule_of_thumb": "at least 100 events and 100 non-events (Collins et al. 2016)",
+  "auroc_se_hanley_mcneil": 0.023301622323116673,
+  "auroc_95ci_halfwidth": 0.04567117975330868,
+  "specificity_95ci_halfwidth": 0.1162932040934029
+}
